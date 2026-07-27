@@ -1,0 +1,15 @@
+sitara: help
+sitara: time
+sitara: date
+sitara: joke
+Bot: Why do programmers prefer Python? Because it's easy to 'byte' into!
+sitara: calculator
+sitara: joke
+Bot: Debugging: Removing the needles from the haystack.
+sitara: joke
+Bot: Debugging: Removing the needles from the haystack.
+sitara: hisory
+Bot: Sorry, I don't understand that. Type 'help' to see available commands.
+sitara: history
+sitara: bye
+Bot: Goodbye
